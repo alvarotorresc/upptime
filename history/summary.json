@@ -112,19 +112,19 @@
     "url": "https://devtools.alvarotc.com",
     "icon": "https://devtools.alvarotc.com/favicon.svg",
     "slug": "dev-tools",
-    "status": "down",
+    "status": "up",
     "uptime": "100.00%",
-    "uptimeDay": "99.98%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
+    "uptimeDay": "99.67%",
+    "uptimeWeek": "99.95%",
+    "uptimeMonth": "99.99%",
     "uptimeYear": "100.00%",
-    "time": 617,
-    "timeDay": 460,
-    "timeWeek": 573,
-    "timeMonth": 586,
-    "timeYear": 617,
+    "time": 616,
+    "timeDay": 434,
+    "timeWeek": 559,
+    "timeMonth": 582,
+    "timeYear": 616,
     "dailyMinutesDown": {
-      "2026-12-19": 0
+      "2026-12-19": 5
     }
   },
   {
