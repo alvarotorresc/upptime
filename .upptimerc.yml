@@ -37,11 +37,6 @@ sites:
     icon: https://devtools.alvarotc.com/favicon.svg
     expectedStatusCodes:
       - 200
-  - name: BaseCero
-    url: https://basecero.alvarotc.com
-    icon: https://basecero.alvarotc.com/app/icons/icon.svg
-    expectedStatusCodes:
-      - 200
 
 
 workflowSchedule:
